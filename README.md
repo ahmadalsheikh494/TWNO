@@ -4,6 +4,10 @@ PyTorch implementation of **A Tilt–Wave Neural Operator for Predicting Liquid 
 
 TWNO forecasts a liquid surface from five height fields and the prescribed horizontal acceleration. A tilted plane describes the large-scale motion. A second branch predicts the waves relative to this plane. The model removes the fitted plane from the wave prediction before combining the two outputs.
 
+[![TWNO fits planes to five height fields and combines the predicted tilt with a wave residual to forecast the next surface.](assets/twno-architecture.png)](assets/twno-architecture.png)
+
+**TWNO architecture.** The upper branch predicts the next tilt plane. The lower branch removes any remaining tilt from its wave prediction before the two outputs are added.
+
 ## Data availability
 
 The industrial simulation dataset is proprietary. For data access requests, please contact **[Ahmad Alsheikh](mailto:ahmad.alsheikh@th-deg.de)** directly at **ahmad.alsheikh@th-deg.de**. Please include your affiliation and intended research use. Access is subject to approval by the data owner.
