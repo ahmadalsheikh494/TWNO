@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript when using TWNO in your research."
+title: "TWNO — Tilt–Wave Neural Operator"
+type: software
+authors:
+  - family-names: Alsheikh
+    given-names: Ahmad
+    email: ahmad.alsheikh@th-deg.de
+  - family-names: Fischer
+    given-names: Andreas
+preferred-citation:
+  type: unpublished
+  title: "A Tilt–Wave Neural Operator for Predicting Liquid Sloshing During Bottle Transport"
+  authors:
+    - family-names: Alsheikh
+      given-names: Ahmad
+    - family-names: Fischer
+      given-names: Andreas
