@@ -1,6 +1,6 @@
 # TWNO · Tilt–Wave Neural Operator
 
-PyTorch implementation of **A Tilt–Wave Neural Operator for Predicting Liquid Sloshing During Bottle Transport** by Ahmad Alsheikh and Andreas Fischer.
+PyTorch implementation of **A Tilt–Wave Neural Operator for Predicting Liquid Sloshing During Bottle Transport** by Ahmad Alsheikh, Andreas Fischer and Thomas Albrecht.
 
 TWNO forecasts a liquid surface from five height fields and the prescribed horizontal acceleration. A tilted plane describes the large-scale motion. A second branch predicts the waves relative to this plane. The model removes the fitted plane from the wave prediction before combining the two outputs.
 
